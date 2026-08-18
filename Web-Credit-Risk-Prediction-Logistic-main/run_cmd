@@ -1,0 +1,7 @@
+cd "Web-Credit-Risk-Prediction-Logistic-main"
+
+dir
+
+python train_model.py
+
+streamlit run app.py
